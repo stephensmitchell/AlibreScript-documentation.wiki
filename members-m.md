@@ -1,0 +1,23 @@
+# Members Index - M
+
+[← Back to Members Index](Members%20Index.md) | [Documentation Home](README.md) | [All Classes](Classes.md)
+
+- **Property** [MajorAxisAngle](Ellipse#majoraxisangle) in [Ellipse](Ellipse.md)
+- **Property** [MajorAxisAngle](EllipticalArc#majoraxisangle) in [EllipticalArc](EllipticalArc.md)
+- **Property** [ManufacturingApprovedBy](Assembly#manufacturingapprovedby) in [Assembly](Assembly.md)
+- **Property** [ManufacturingApprovedBy](Part#manufacturingapprovedby) in [Part](Part.md)
+- **Property** [ManufacturingApprovedDate](Assembly#manufacturingapproveddate) in [Assembly](Assembly.md)
+- **Property** [ManufacturingApprovedDate](Part#manufacturingapproveddate) in [Part](Part.md)
+- **Property** [Mass](Part#mass) in [Part](Part.md)
+- **Property** [Material](Assembly#material) in [Assembly](Assembly.md)
+- **Property** [Material](Part#material) in [Part](Part.md)
+- **Property** [MinorMajorRatio](Ellipse#minormajorratio) in [Ellipse](Ellipse.md)
+- **Property** [MinorMajorRatio](EllipticalArc#minormajorratio) in [EllipticalArc](EllipticalArc.md)
+- **Property** [ModifiedInformation](Assembly#modifiedinformation) in [Assembly](Assembly.md)
+- **Property** [ModifiedInformation](Part#modifiedinformation) in [Part](Part.md)
+- **Method** [MovePart](Assembly#movepart) in [Assembly](Assembly.md)
+- **Method** [MovePart](Assembly#movepart) in [Assembly](Assembly.md)
+- **Method** [MoveParts](Assembly#moveparts) in [Assembly](Assembly.md)
+- **Method** [MoveSubAssemblies](Assembly#movesubassemblies) in [Assembly](Assembly.md)
+- **Method** [MoveSubAssembly](Assembly#movesubassembly) in [Assembly](Assembly.md)
+- **Method** [MoveSubAssembly](Assembly#movesubassembly) in [Assembly](Assembly.md)
