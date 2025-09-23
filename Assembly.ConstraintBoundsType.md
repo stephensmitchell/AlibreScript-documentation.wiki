@@ -1,6 +1,6 @@
 # Assembly.ConstraintBoundsType
 
-[← Back to Classes](Classes.md) | [Documentation Home](README.md) | [All Classes](Classes.md)
+[← Back to Classes](Classes) | [Documentation Home](README) | [All Classes](Classes)
 
 - Namespace: `AlibreScript.API.Assembly`  
 - Kind: `Class`

@@ -1,73 +1,73 @@
 # Namespaces
 
-[← Back to Home](README.md) | [Documentation Home](README.md)
+[← Back to Home](README) | [Documentation Home](README)
 
 ## AlibreScript.API
 
-- [AssembledPart](AssembledPart.md) — API type
-- [AssembledSubAssembly](AssembledSubAssembly.md) — API type
-- [Assembly](Assembly.md) — API type
-- [Axis](Axis.md) — API type
-- [Bspline](Bspline.md) — API type
-- [Bspline3D](Bspline3D.md) — API type
-- [Circle](Circle.md) — API type
-- [CircularArc](CircularArc.md) — API type
-- [CircularArc3D](CircularArc3D.md) — API type
-- [Configuration](Configuration.md) — API type
-- [CSharp](CSharp.md) — API type
-- [Edge](Edge.md) — API type
-- [Ellipse](Ellipse.md) — API type
-- [EllipticalArc](EllipticalArc.md) — API type
-- [Face](Face.md) — API type
-- [Feature](Feature.md) — API type
-- [GlobalParameters](GlobalParameters.md) — API type
-- [GuideCurveTypes](GuideCurveTypes.md) — Type of guide curve
-- [IAxis](IAxis.md) — API type
-- [IPlane](IPlane.md) — API type
-- [IPoint](IPoint.md) — API type
-- [Line](Line.md) — API type
-- [Line3D](Line3D.md) — API type
-- [LockTypes](LockTypes.md) — Type of configuration lock
-- [Parameter](Parameter.md) — API type
-- [ParameterTypes](ParameterTypes.md) — Type of parameter
-- [ParameterUnits](ParameterUnits.md) — Units of parameters
-- [Part](Part.md) — API type
-- [Plane](Plane.md) — API type
-- [Point](Point.md) — API type
-- [Polyline](Polyline.md) — API type
-- [Polyline3D](Polyline3D.md) — API type
-- [PolylinePoint](PolylinePoint.md) — API type
-- [PolylinePoint3D](PolylinePoint3D.md) — API type
-- [Sketch](Sketch.md) — API type
-- [Sketch3D](Sketch3D.md) — API type
-- [SketchPoint](SketchPoint.md) — API type
-- [SketchPoint3D](SketchPoint3D.md) — API type
-- [ThreeD](ThreeD.md) — API type
-- [TwoD](TwoD.md) — API type
-- [UnitTypes](UnitTypes.md) — Supported units
-- [Vertex](Vertex.md) — API type
-- [Windows](Windows.md) — API type
-- [WindowsInputTypes](WindowsInputTypes.md) — Type of Windows input
+- [AssembledPart](AssembledPart) — API type
+- [AssembledSubAssembly](AssembledSubAssembly) — API type
+- [Assembly](Assembly) — API type
+- [Axis](Axis) — API type
+- [Bspline](Bspline) — API type
+- [Bspline3D](Bspline3D) — API type
+- [Circle](Circle) — API type
+- [CircularArc](CircularArc) — API type
+- [CircularArc3D](CircularArc3D) — API type
+- [Configuration](Configuration) — API type
+- [CSharp](CSharp) — API type
+- [Edge](Edge) — API type
+- [Ellipse](Ellipse) — API type
+- [EllipticalArc](EllipticalArc) — API type
+- [Face](Face) — API type
+- [Feature](Feature) — API type
+- [GlobalParameters](GlobalParameters) — API type
+- [GuideCurveTypes](GuideCurveTypes) — Type of guide curve
+- [IAxis](IAxis) — API type
+- [IPlane](IPlane) — API type
+- [IPoint](IPoint) — API type
+- [Line](Line) — API type
+- [Line3D](Line3D) — API type
+- [LockTypes](LockTypes) — Type of configuration lock
+- [Parameter](Parameter) — API type
+- [ParameterTypes](ParameterTypes) — Type of parameter
+- [ParameterUnits](ParameterUnits) — Units of parameters
+- [Part](Part) — API type
+- [Plane](Plane) — API type
+- [Point](Point) — API type
+- [Polyline](Polyline) — API type
+- [Polyline3D](Polyline3D) — API type
+- [PolylinePoint](PolylinePoint) — API type
+- [PolylinePoint3D](PolylinePoint3D) — API type
+- [Sketch](Sketch) — API type
+- [Sketch3D](Sketch3D) — API type
+- [SketchPoint](SketchPoint) — API type
+- [SketchPoint3D](SketchPoint3D) — API type
+- [ThreeD](ThreeD) — API type
+- [TwoD](TwoD) — API type
+- [UnitTypes](UnitTypes) — Supported units
+- [Vertex](Vertex) — API type
+- [Windows](Windows) — API type
+- [WindowsInputTypes](WindowsInputTypes) — Type of Windows input
 
 ## AlibreScript.API.Assembly
 
-- [Assembly.ConstraintBoundsType](Assembly.ConstraintBoundsType.md) — Assembly constraint bounds types
+- [Assembly.ConstraintBoundsType](Assembly.ConstraintBoundsType) — Assembly constraint bounds types
 
 ## AlibreScript.API.CircularArc
 
-- [CircularArc.ArcType](CircularArc.ArcType.md) — Types of circular arcs
+- [CircularArc.ArcType](CircularArc.ArcType) — Types of circular arcs
 
 ## AlibreScript.API.CircularArc3D
 
-- [CircularArc3D.ArcType](CircularArc3D.ArcType.md) — Types of circular arcs
+- [CircularArc3D.ArcType](CircularArc3D.ArcType) — Types of circular arcs
 
 ## AlibreScript.API.Part
 
-- [Part.DirectionType](Part.DirectionType.md) — Extrusion directions - extrude along...
-- [Part.EndCondition](Part.EndCondition.md) — Extrusion end conditions - extrude until...
-- [Part.FileTypes](Part.FileTypes.md) — Supported file types
+- [Part.DirectionType](Part.DirectionType) — Extrusion directions - extrude along...
+- [Part.EndCondition](Part.EndCondition) — Extrusion end conditions - extrude until...
+- [Part.FileTypes](Part.FileTypes) — Supported file types
 
 ## AlibreScript.API.Sketch
 
-- [Sketch.Constraints](Sketch.Constraints.md) — Supported sketch constraints
+- [Sketch.Constraints](Sketch.Constraints) — Supported sketch constraints
 

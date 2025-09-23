@@ -1,6 +1,6 @@
 # Line
 
-[← Back to Classes](Classes.md) | [Documentation Home](README.md) | [Methods Index](Methods-Index.md) | [Properties Index](Properties-Index.md)
+[← Back to Classes](Classes) | [Documentation Home](README) | [Methods Index](Methods-Index) | [Properties Index](Properties-Index)
 
 - Namespace: `AlibreScript.API`  
 - Kind: `Class`

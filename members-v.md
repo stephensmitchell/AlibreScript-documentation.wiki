@@ -1,7 +1,7 @@
 # Members Index - V
 
-[← Back to Members Index](Members-Index.md) | [Documentation Home](README.md) | [All Classes](Classes.md)
+[← Back to Members Index](Members-Index) | [Documentation Home](README) | [All Classes](Classes)
 
-- **Property** [Value](Parameter#value) in [Parameter](Parameter.md)
-- **Property** [Vendor](Assembly#vendor) in [Assembly](Assembly.md)
-- **Property** [Vendor](Part#vendor) in [Part](Part.md)
+- **Property** [Value](Parameter#value) in [Parameter](Parameter)
+- **Property** [Vendor](Assembly#vendor) in [Assembly](Assembly)
+- **Property** [Vendor](Part#vendor) in [Part](Part)

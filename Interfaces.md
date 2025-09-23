@@ -1,6 +1,6 @@
 # Interfaces
 
-[← Back to Home](README.md) | [Documentation Home](README.md) | [Classes](Classes.md)
+[← Back to Home](README) | [Documentation Home](README) | [Classes](Classes)
 
 ## IAxis
 Namespace: `AlibreScript.API`

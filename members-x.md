@@ -1,12 +1,12 @@
 # Members Index - X
 
-[← Back to Members Index](Members-Index.md) | [Documentation Home](README.md) | [All Classes](Classes.md)
+[← Back to Members Index](Members-Index) | [Documentation Home](README) | [All Classes](Classes)
 
-- **Property** [X](Point#x) in [Point](Point.md)
-- **Property** [X](SketchPoint#x) in [SketchPoint](SketchPoint.md)
-- **Property** [X](SketchPoint3D#x) in [SketchPoint3D](SketchPoint3D.md)
-- **Property** [X](Vertex#x) in [Vertex](Vertex.md)
-- **Property** [XAxis](Assembly#xaxis) in [Assembly](Assembly.md)
-- **Property** [XAxis](Part#xaxis) in [Part](Part.md)
-- **Property** [XYPlane](Assembly#xyplane) in [Assembly](Assembly.md)
-- **Property** [XYPlane](Part#xyplane) in [Part](Part.md)
+- **Property** [X](Point#x) in [Point](Point)
+- **Property** [X](SketchPoint#x) in [SketchPoint](SketchPoint)
+- **Property** [X](SketchPoint3D#x) in [SketchPoint3D](SketchPoint3D)
+- **Property** [X](Vertex#x) in [Vertex](Vertex)
+- **Property** [XAxis](Assembly#xaxis) in [Assembly](Assembly)
+- **Property** [XAxis](Part#xaxis) in [Part](Part)
+- **Property** [XYPlane](Assembly#xyplane) in [Assembly](Assembly)
+- **Property** [XYPlane](Part#xyplane) in [Part](Part)

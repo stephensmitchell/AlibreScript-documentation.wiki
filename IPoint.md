@@ -1,6 +1,6 @@
 # IPoint
 
-[← Back to Classes](Classes.md) | [Documentation Home](README.md) | [Interfaces](Interfaces.md)
+[← Back to Classes](Classes) | [Documentation Home](README) | [Interfaces](Interfaces)
 
 - Namespace: `AlibreScript.API`  
 - Kind: `Interface`
