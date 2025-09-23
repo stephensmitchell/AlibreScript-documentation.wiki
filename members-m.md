@@ -1,6 +1,6 @@
 # Members Index - M
 
-[← Back to Members Index](Members%20Index.md) | [Documentation Home](README.md) | [All Classes](Classes.md)
+[← Back to Members Index](Members-Index.md) | [Documentation Home](README.md) | [All Classes](Classes.md)
 
 - **Property** [MajorAxisAngle](Ellipse#majoraxisangle) in [Ellipse](Ellipse.md)
 - **Property** [MajorAxisAngle](EllipticalArc#majoraxisangle) in [EllipticalArc](EllipticalArc.md)

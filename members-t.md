@@ -1,6 +1,6 @@
 # Members Index - T
 
-[← Back to Members Index](Members%20Index.md) | [Documentation Home](README.md) | [All Classes](Classes.md)
+[← Back to Members Index](Members-Index.md) | [Documentation Home](README.md) | [All Classes](Classes.md)
 
 - **Property** [Title](Assembly#title) in [Assembly](Assembly.md)
 - **Property** [Title](Part#title) in [Part](Part.md)

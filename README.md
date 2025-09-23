@@ -6,7 +6,7 @@ Documentation for the AlibreScript API for IronPython 2.7.10. This documentation
 
 - [Namespaces](Namespaces.md)
 - [Classes](Classes.md)
-- [Methods Index](Methods%20Index.md)
-- [Properties Index](Properties%20Index.md)
-- [Members Index](Members%20Index.md)
-- [Class List](Class%20List.md)
+- [Methods Index](Methods-Index.md)
+- [Properties Index](Properties-Index.md)
+- [Members Index](Members-Index.md)
+- [Class List](Class-List.md)

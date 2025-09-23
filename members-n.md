@@ -1,6 +1,6 @@
 # Members Index - N
 
-[← Back to Members Index](Members%20Index.md) | [Documentation Home](README.md) | [All Classes](Classes.md)
+[← Back to Members Index](Members-Index.md) | [Documentation Home](README.md) | [All Classes](Classes.md)
 
 - **Property** [Name](AssembledPart#name) in [AssembledPart](AssembledPart.md)
 - **Property** [Name](AssembledSubAssembly#name) in [AssembledSubAssembly](AssembledSubAssembly.md)

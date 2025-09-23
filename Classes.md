@@ -1,6 +1,6 @@
 # Classes
 
-[← Back to Home](README.md) | [Documentation Home](README.md) | [Methods Index](Methods%20Index.md) | [Properties Index](Properties%20Index.md) | [Members Index](Members%20Index.md)
+[← Back to Home](README.md) | [Documentation Home](README.md) | [Methods Index](Methods-Index.md) | [Properties Index](Properties-Index.md) | [Members Index](Members-Index.md)
 
 - [AssembledPart](AssembledPart.md) (Class)
 - [AssembledSubAssembly](AssembledSubAssembly.md) (Class)

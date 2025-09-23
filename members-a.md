@@ -1,6 +1,6 @@
 # Members Index - A
 
-[← Back to Members Index](Members%20Index.md) | [Documentation Home](README.md) | [All Classes](Classes.md)
+[← Back to Members Index](Members-Index.md) | [Documentation Home](README.md) | [All Classes](Classes.md)
 
 - **Method** [Activate](Configuration#activate) in [Configuration](Configuration.md)
 - **Method** [Add3DSketch](Part#add3dsketch) in [Part](Part.md)

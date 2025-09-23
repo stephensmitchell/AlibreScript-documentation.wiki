@@ -1,6 +1,6 @@
 # Properties
 
-[← Back to Home](README.md) | [Documentation Home](README.md) | [Classes](Classes.md) | [Properties Index](Properties%20Index.md)
+[← Back to Home](README.md) | [Documentation Home](README.md) | [Classes](Classes.md) | [Properties Index](Properties-Index.md)
 
 ## A
 

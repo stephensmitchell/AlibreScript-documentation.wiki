@@ -1,6 +1,6 @@
 # Members Index - Y
 
-[← Back to Members Index](Members%20Index.md) | [Documentation Home](README.md) | [All Classes](Classes.md)
+[← Back to Members Index](Members-Index.md) | [Documentation Home](README.md) | [All Classes](Classes.md)
 
 - **Property** [Y](Point#y) in [Point](Point.md)
 - **Property** [Y](SketchPoint#y) in [SketchPoint](SketchPoint.md)

@@ -1,6 +1,6 @@
 # Complete Members Index
 
-[← Back to Home](README.md) | [Documentation Home](README.md) | [Classes](Classes.md) | [Methods Index](Methods%20Index.md) | [Properties Index](Properties%20Index.md)
+[← Back to Home](README.md) | [Documentation Home](README.md) | [Classes](Classes.md) | [Methods Index](Methods-Index.md) | [Properties Index](Properties-Index.md)
 
 Alphabetical index of all methods and properties.
 

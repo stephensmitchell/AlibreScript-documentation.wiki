@@ -1,6 +1,6 @@
 # Methods Index
 
-[← Back to Home](README.md) | [Documentation Home](README.md) | [Classes](Classes.md) | [Properties Index](Properties%20Index.md) | [Members Index](Members%20Index.md)
+[← Back to Home](README.md) | [Documentation Home](README.md) | [Classes](Classes.md) | [Properties Index](Properties-Index.md) | [Members Index](Members-Index.md)
 
 ## #
 

@@ -1,6 +1,6 @@
 # Members Index - C
 
-[← Back to Members Index](Members%20Index.md) | [Documentation Home](README.md) | [All Classes](Classes.md)
+[← Back to Members Index](Members-Index.md) | [Documentation Home](README.md) | [All Classes](Classes.md)
 
 - **Property** [Center](Circle#center) in [Circle](Circle.md)
 - **Property** [Center](CircularArc#center) in [CircularArc](CircularArc.md)

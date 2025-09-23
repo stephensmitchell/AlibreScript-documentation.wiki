@@ -1,6 +1,6 @@
 # Members Index - G
 
-[← Back to Members Index](Members%20Index.md) | [Documentation Home](README.md) | [All Classes](Classes.md)
+[← Back to Members Index](Members-Index.md) | [Documentation Home](README.md) | [All Classes](Classes.md)
 
 - **Method** [Get3DSketch](Part#get3dsketch) in [Part](Part.md)
 - **Method** [GetActiveConfiguration](Assembly#getactiveconfiguration) in [Assembly](Assembly.md)

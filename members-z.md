@@ -1,6 +1,6 @@
 # Members Index - Z
 
-[← Back to Members Index](Members%20Index.md) | [Documentation Home](README.md) | [All Classes](Classes.md)
+[← Back to Members Index](Members-Index.md) | [Documentation Home](README.md) | [All Classes](Classes.md)
 
 - **Property** [Z](Point#z) in [Point](Point.md)
 - **Property** [Z](SketchPoint3D#z) in [SketchPoint3D](SketchPoint3D.md)
