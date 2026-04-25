@@ -1,8 +1,12 @@
-# Complete Class List
+*Complete alphabetical listing of all classes in the AlibreScript API with descriptions*
 
-[← Back to Home](README) | [Documentation Home](README) | [Classes](Classes)
+## Quick Navigation
+- [Categorized Classes](Classes.md) - Browse classes by functionality
+- [Search Methods](Methods-Index.md) - Find specific methods
+- [Property Reference](Properties-Index.md) - Browse properties
+- [Core Interfaces](Interfaces.md) - Interface definitions
 
-Alphabetical listing of all classes in the AlibreScript API.
+## Complete Class Reference
 
 ## AssembledPart
 Namespace: `AlibreScript.API`
@@ -182,4 +186,3 @@ Namespace: `AlibreScript.API`
 Namespace: `AlibreScript.API`
 
 Type of Windows input
-

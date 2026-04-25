@@ -1,8 +1,4 @@
-# Plane
-
-[← Back to Classes](Classes) | [Documentation Home](README) | [Methods Index](Methods-Index) | [Properties Index](Properties-Index)
-
-- Namespace: `AlibreScript.API`  
+- Namespace: `AlibreScript.API`
 - Kind: `Class`
 
 ## Properties
@@ -20,15 +16,14 @@ Checks if another plane is parallel to this one
 
 ```python
 def IsParallel(other_plane):
-    """
-    Checks if another plane is parallel to this one
+"""
+Checks if another plane is parallel to this one
 
-    Args:
-        other_plane (Plane): The other plane to check
+Args:
+other_plane (Plane): The other plane to check
 
-    Returns:
-        true if the planes are parallel
+Returns:
+true if the planes are parallel
 
-    """
+"""
 ```
-

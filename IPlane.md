@@ -1,9 +1,16 @@
-# IPlane
+**Namespace:** `AlibreScript.API` | **Kind:** Interface
 
-[← Back to Classes](Classes) | [Documentation Home](README) | [Interfaces](Interfaces)
+The IPlane interface defines the contract for plane operations and properties, essential for 3D geometry operations and coordinate system definitions.
 
-- Namespace: `AlibreScript.API`  
-- Kind: `Interface`
+## Related Classes
+- [Plane](Plane.md) - Concrete plane implementation
+- [IAxis](IAxis.md) - Related axis interface
+- [IPoint](IPoint.md) - Related point interface
+- [Sketch](Sketch.md) - Sketch planes
+- [Part](Part.md) - Contains plane elements
+
+## Quick Navigation
+- [Methods](IPlane.md#methods) - Interface operations
 
 ## Methods
 
@@ -13,4 +20,3 @@ Gets the part occurrence for this instance
 ```python
 Object GetOccurrence()
 ```
-

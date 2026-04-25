@@ -1,8 +1,4 @@
-# CSharp
-
-[← Back to Classes](Classes) | [Documentation Home](README) | [Methods Index](Methods-Index) | [Properties Index](Properties-Index)
-
-- Namespace: `AlibreScript.API`  
+- Namespace: `AlibreScript.API`
 - Kind: `Class`
 
 ## Methods
@@ -14,16 +10,16 @@ Compiles C# code
 
 ```python
 def Compile(code):
-    """
-    Compiles C# code
+"""
+Compiles C# code
 
-    Args:
-        code (str): Code to compile
+Args:
+code (str): Code to compile
 
-    Returns:
-        Compiled code object
+Returns:
+Compiled code object
 
-    """
+"""
 ```
 
 
@@ -35,33 +31,33 @@ Compiles and runs C# code
 
 ```python
 def CompileAndRun(code):
-    """
-    Compiles and runs C# code
+"""
+Compiles and runs C# code
 
-    Args:
-        code (str): Code to compile and run
+Args:
+code (str): Code to compile and run
 
-    Returns:
-        Updated dictionary of variables
+Returns:
+Updated dictionary of variables
 
-    """
+"""
 ```
 
 **Overload 2:**
 
 ```python
 def CompileAndRun(code, variables):
-    """
-    Compiles and runs C# code
+"""
+Compiles and runs C# code
 
-    Args:
-        code (str): Code to compile and run
-        variables (IronPython.Runtime.PythonDictionary): Dictionary of variables
+Args:
+code (str): Code to compile and run
+variables (IronPython.Runtime.PythonDictionary): Dictionary of variables
 
-    Returns:
-        Updated dictionary of variables
+Returns:
+Updated dictionary of variables
 
-    """
+"""
 ```
 
 
@@ -73,32 +69,31 @@ Runs compiled C# code
 
 ```python
 def Run(script):
-    """
-    Runs compiled C# code
+"""
+Runs compiled C# code
 
-    Args:
-        script (Microsoft.CodeAnalysis.Scripting.Script{System.Object[]}): Compiled code object to run
+Args:
+script (Microsoft.CodeAnalysis.Scripting.Script{System.Object[]}): Compiled code object to run
 
-    Returns:
-        Updated dictionary of variables
+Returns:
+Updated dictionary of variables
 
-    """
+"""
 ```
 
 **Overload 2:**
 
 ```python
 def Run(script, variables):
-    """
-    Runs compiled C# code
+"""
+Runs compiled C# code
 
-    Args:
-        script (Microsoft.CodeAnalysis.Scripting.Script{System.Object[]}): Compiled code object to run
-        variables (IronPython.Runtime.PythonDictionary): Dictionary of variables or None for no variables
+Args:
+script (Microsoft.CodeAnalysis.Scripting.Script{System.Object[]}): Compiled code object to run
+variables (IronPython.Runtime.PythonDictionary): Dictionary of variables or None for no variables
 
-    Returns:
-        Updated dictionary of variables
+Returns:
+Updated dictionary of variables
 
-    """
+"""
 ```
-

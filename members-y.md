@@ -1,12 +1,8 @@
-# Members Index - Y
-
-[← Back to Members Index](Members-Index) | [Documentation Home](README) | [All Classes](Classes)
-
-- **Property** [Y](Point#y) in [Point](Point)
-- **Property** [Y](SketchPoint#y) in [SketchPoint](SketchPoint)
-- **Property** [Y](SketchPoint3D#y) in [SketchPoint3D](SketchPoint3D)
-- **Property** [Y](Vertex#y) in [Vertex](Vertex)
-- **Property** [YAxis](Assembly#yaxis) in [Assembly](Assembly)
-- **Property** [YAxis](Part#yaxis) in [Part](Part)
-- **Property** [YZPlane](Assembly#yzplane) in [Assembly](Assembly)
-- **Property** [YZPlane](Part#yzplane) in [Part](Part)
+- **Property** [Y](Point.md#y) in [Point](Point.md)
+- **Property** [Y](SketchPoint.md#y) in [SketchPoint](SketchPoint.md)
+- **Property** [Y](SketchPoint3D.md#y) in [SketchPoint3D](SketchPoint3D.md)
+- **Property** [Y](Vertex.md#y) in [Vertex](Vertex.md)
+- **Property** [YAxis](Assembly.md#yaxis) in [Assembly](Assembly.md)
+- **Property** [YAxis](Part.md#yaxis) in [Part](Part.md)
+- **Property** [YZPlane](Assembly.md#yzplane) in [Assembly](Assembly.md)
+- **Property** [YZPlane](Part.md#yzplane) in [Part](Part.md)

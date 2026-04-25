@@ -1,45 +1,55 @@
-# Members Index - C
+*All members starting with the letter "C"*
 
-[← Back to Members Index](Members-Index) | [Documentation Home](README) | [All Classes](Classes)
+## Key Categories in "C"
 
-- **Property** [Center](Circle#center) in [Circle](Circle)
-- **Property** [Center](CircularArc#center) in [CircularArc](CircularArc)
-- **Property** [Center](CircularArc3D#center) in [CircularArc3D](CircularArc3D)
-- **Property** [Center](Ellipse#center) in [Ellipse](Ellipse)
-- **Property** [Center](EllipticalArc#center) in [EllipticalArc](EllipticalArc)
-- **Property** [CenterPoint](Circle#centerpoint) in [Circle](Circle)
-- **Property** [CenterPoint](CircularArc#centerpoint) in [CircularArc](CircularArc)
-- **Property** [CenterPoint](Ellipse#centerpoint) in [Ellipse](Ellipse)
-- **Property** [CenterPoint](EllipticalArc#centerpoint) in [EllipticalArc](EllipticalArc)
-- **Method** [Clone](Polyline#clone) in [Polyline](Polyline)
-- **Method** [Clone](Polyline#clone) in [Polyline](Polyline)
-- **Method** [Clone](Polyline3D#clone) in [Polyline3D](Polyline3D)
-- **Method** [Clone](Polyline3D#clone) in [Polyline3D](Polyline3D)
-- **Method** [Close](Assembly#close) in [Assembly](Assembly)
-- **Method** [Close](GlobalParameters#close) in [GlobalParameters](GlobalParameters)
-- **Method** [Close](Part#close) in [Part](Part)
-- **Method** [CloseForm](Windows#closeform) in [Windows](Windows)
-- **Property** [Comment](Assembly#comment) in [Assembly](Assembly)
-- **Property** [Comment](Parameter#comment) in [Parameter](Parameter)
-- **Property** [Comment](Part#comment) in [Part](Part)
-- **Method** [Compile](CSharp#compile) in [CSharp](CSharp)
-- **Method** [CompileAndRun](CSharp#compileandrun) in [CSharp](CSharp)
-- **Method** [CompileAndRun](CSharp#compileandrun) in [CSharp](CSharp)
-- **Property** [Configurations](AssembledPart#configurations) in [AssembledPart](AssembledPart)
-- **Property** [Configurations](AssembledSubAssembly#configurations) in [AssembledSubAssembly](AssembledSubAssembly)
-- **Property** [Configurations](Assembly#configurations) in [Assembly](Assembly)
-- **Property** [Configurations](GlobalParameters#configurations) in [GlobalParameters](GlobalParameters)
-- **Property** [Configurations](Part#configurations) in [Part](Part)
-- **Property** [ControlPoints](Bspline#controlpoints) in [Bspline](Bspline)
-- **Property** [ControlPoints](Bspline3D#controlpoints) in [Bspline3D](Bspline3D)
-- **Method** [CopyFrom](Sketch#copyfrom) in [Sketch](Sketch)
-- **Method** [CopyFrom](Sketch#copyfrom) in [Sketch](Sketch)
-- **Property** [CostCenter](Assembly#costcenter) in [Assembly](Assembly)
-- **Property** [CostCenter](Part#costcenter) in [Part](Part)
-- **Property** [CreatedBy](Assembly#createdby) in [Assembly](Assembly)
-- **Property** [CreatedBy](Part#createdby) in [Part](Part)
-- **Property** [CreatedDate](Assembly#createddate) in [Assembly](Assembly)
-- **Property** [CreatedDate](Part#createddate) in [Part](Part)
-- **Method** [CreateUniqueName](Assembly#createuniquename) in [Assembly](Assembly)
-- **Property** [CreatingApplication](Assembly#creatingapplication) in [Assembly](Assembly)
-- **Property** [CreatingApplication](Part#creatingapplication) in [Part](Part)
+### Geometry Properties
+- [Center](Circle.md#center) - Center points of geometric shapes
+- [CenterPoint](Circle.md#centerpoint) - Center as sketch point objects
+
+### Documentation Properties
+- [Comment](Assembly.md#comment) - Object comments and descriptions
+
+### Object Operations
+- [Clone](Polyline.md#clone) - Duplicate objects
+- [Close](Assembly.md#close) - Close files and objects
+- [Compile](CSharp.md#compile) - Code compilation
+
+## Complete List
+
+- **Property** [Center](Circle.md#center) in [Circle](Circle.md)
+- **Property** [Center](CircularArc.md#center) in [CircularArc](CircularArc.md)
+- **Property** [Center](CircularArc3D.md#center) in [CircularArc3D](CircularArc3D.md)
+- **Property** [Center](Ellipse.md#center) in [Ellipse](Ellipse.md)
+- **Property** [Center](EllipticalArc.md#center) in [EllipticalArc](EllipticalArc.md)
+- **Property** [CenterPoint](Circle.md#centerpoint) in [Circle](Circle.md)
+- **Property** [CenterPoint](CircularArc.md#centerpoint) in [CircularArc](CircularArc.md)
+- **Property** [CenterPoint](Ellipse.md#centerpoint) in [Ellipse](Ellipse.md)
+- **Property** [CenterPoint](EllipticalArc.md#centerpoint) in [EllipticalArc](EllipticalArc.md)
+- **Method** [Clone](Polyline.md#clone) in [Polyline](Polyline.md)
+- **Method** [Clone](Polyline3D.md#clone) in [Polyline3D](Polyline3D.md)
+- **Method** [Close](Assembly.md#close) in [Assembly](Assembly.md)
+- **Method** [Close](GlobalParameters.md#close) in [GlobalParameters](GlobalParameters.md)
+- **Method** [Close](Part.md#close) in [Part](Part.md)
+- **Method** [CloseForm](Windows.md#closeform) in [Windows](Windows.md)
+- **Property** [Comment](Assembly.md#comment) in [Assembly](Assembly.md)
+- **Property** [Comment](Parameter.md#comment) in [Parameter](Parameter.md)
+- **Property** [Comment](Part.md#comment) in [Part](Part.md)
+- **Method** [Compile](CSharp.md#compile) in [CSharp](CSharp.md)
+- **Method** [CompileAndRun](CSharp.md#compileandrun) in [CSharp](CSharp.md)
+- **Property** [Configurations](AssembledPart.md#configurations) in [AssembledPart](AssembledPart.md)
+- **Property** [Configurations](AssembledSubAssembly.md#configurations) in [AssembledSubAssembly](AssembledSubAssembly.md)
+- **Property** [Configurations](Assembly.md#configurations) in [Assembly](Assembly.md)
+- **Property** [Configurations](GlobalParameters.md#configurations) in [GlobalParameters](GlobalParameters.md)
+- **Property** [Configurations](Part.md#configurations) in [Part](Part.md)
+- **Property** [ControlPoints](Bspline.md#controlpoints) in [Bspline](Bspline.md)
+- **Property** [ControlPoints](Bspline3D.md#controlpoints) in [Bspline3D](Bspline3D.md)
+- **Method** [CopyFrom](Sketch.md#copyfrom) in [Sketch](Sketch.md)
+- **Property** [CostCenter](Assembly.md#costcenter) in [Assembly](Assembly.md)
+- **Property** [CostCenter](Part.md#costcenter) in [Part](Part.md)
+- **Property** [CreatedBy](Assembly.md#createdby) in [Assembly](Assembly.md)
+- **Property** [CreatedBy](Part.md#createdby) in [Part](Part.md)
+- **Property** [CreatedDate](Assembly.md#createddate) in [Assembly](Assembly.md)
+- **Property** [CreatedDate](Part.md#createddate) in [Part](Part.md)
+- **Method** [CreateUniqueName](Assembly.md#createuniquename) in [Assembly](Assembly.md)
+- **Property** [CreatingApplication](Assembly.md#creatingapplication) in [Assembly](Assembly.md)
+- **Property** [CreatingApplication](Part.md#creatingapplication) in [Part](Part.md)

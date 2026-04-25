@@ -1,7 +1,3 @@
-# Edge
-
-[← Back to Classes](Classes) | [Documentation Home](README) | [Methods Index](Methods-Index) | [Properties Index](Properties-Index)
-
 - Namespace: `AlibreScript.API`
 - Kind: `Class`
 
@@ -30,7 +26,7 @@ Object GetPart()
 
 ### GetSelectionAssembly
 The assembly that the edge was selected on
-            Only valid when a selection has been made
+Only valid when a selection has been made
 
 ```python
 Object GetSelectionAssembly()
@@ -42,4 +38,3 @@ Gets a python list of the current vertices in the edge
 ```python
 Object GetVertices()
 ```
-

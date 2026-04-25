@@ -1,8 +1,4 @@
-# Vertex
-
-[← Back to Classes](Classes) | [Documentation Home](README) | [Methods Index](Methods-Index) | [Properties Index](Properties-Index)
-
-- Namespace: `AlibreScript.API`  
+- Namespace: `AlibreScript.API`
 - Kind: `Class`
 
 ## Properties
@@ -34,9 +30,8 @@ Object GetPart()
 
 ### GetSelectionAssembly
 The assembly that the edge was selected on
-            Only valid when a selection has been made
+Only valid when a selection has been made
 
 ```python
 Object GetSelectionAssembly()
 ```
-

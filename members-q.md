@@ -1,5 +1,1 @@
-# Members Index - Q
-
-[← Back to Members Index](Members-Index) | [Documentation Home](README) | [All Classes](Classes)
-
-- **Method** [QuestionDialog](Windows#questiondialog) in [Windows](Windows)
+- **Method** [QuestionDialog](Windows.md#questiondialog) in [Windows](Windows.md)

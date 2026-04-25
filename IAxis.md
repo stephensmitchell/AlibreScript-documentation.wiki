@@ -1,9 +1,16 @@
-# IAxis
+**Namespace:** `AlibreScript.API` | **Kind:** Interface
 
-[← Back to Classes](Classes) | [Documentation Home](README) | [Interfaces](Interfaces)
+The IAxis interface defines the contract for axis operations and properties, providing a consistent interface for geometric axis definitions and transformations.
 
-- Namespace: `AlibreScript.API`  
-- Kind: `Interface`
+## Related Classes
+- [Axis](Axis.md) - Concrete axis implementation
+- [IPlane](IPlane.md) - Related plane interface
+- [IPoint](IPoint.md) - Related point interface
+- [Part](Part.md) - Contains axis elements
+- [Assembly](Assembly.md) - Assembly axis operations
+
+## Quick Navigation
+- [Methods](IAxis.md#methods) - Interface operations
 
 ## Methods
 
@@ -13,4 +20,3 @@ Gets the part occurrence for this instance
 ```python
 Object GetOccurrence()
 ```
-

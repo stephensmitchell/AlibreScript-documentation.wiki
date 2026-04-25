@@ -1,8 +1,4 @@
-# Bspline3D
-
-[← Back to Classes](Classes) | [Documentation Home](README) | [All Classes](Classes)
-
-- Namespace: `AlibreScript.API`  
+- Namespace: `AlibreScript.API`
 - Kind: `Class`
 
 ## Properties
@@ -40,17 +36,17 @@ Creates a bspline
 
 ```python
 def Bspline3D(order, control_points, knot_vectors, weights, is_reference):
-    """
-    Creates a bspline
+"""
+Creates a bspline
 
-    Args:
-        order (int): Order of the bspline
-        control_points (list): Value of control points [Point1X, Point1Y, ...]
-        knot_vectors (list): Knot vectors [KnotVector1, KnotVector2, ...]
-        weights (list): Point weights [Weight1, Weight2, ...]
-        is_reference (bool): True if a reference bspline, false if a regular bspline
+Args:
+order (int): Order of the bspline
+control_points (list): Value of control points [Point1X, Point1Y, ...]
+knot_vectors (list): Knot vectors [KnotVector1, KnotVector2, ...]
+weights (list): Point weights [Weight1, Weight2, ...]
+is_reference (bool): True if a reference bspline, false if a regular bspline
 
-    """
+"""
 ```
 
 
@@ -60,16 +56,16 @@ Gets the normal vector at a point on the spline
 
 ```python
 def GetNormalAt(u):
-    """
-    Gets the normal vector at a point on the spline
+"""
+Gets the normal vector at a point on the spline
 
-    Args:
-        u (float): Location along the spline. 0.0 = start, 1.0 = end
+Args:
+u (float): Location along the spline. 0.0 = start, 1.0 = end
 
-    Returns:
-        Vector for point on the spline at the specified location (A, B, C)
+Returns:
+Vector for point on the spline at the specified location (A, B, C)
 
-    """
+"""
 ```
 
 
@@ -79,16 +75,16 @@ Gets a point on the spline
 
 ```python
 def GetPointAt(u):
-    """
-    Gets a point on the spline
+"""
+Gets a point on the spline
 
-    Args:
-        u (float): Location along the spline. 0.0 = start, 1.0 = end
+Args:
+u (float): Location along the spline. 0.0 = start, 1.0 = end
 
-    Returns:
-        Point on the spline at the specified location [X, Y, Z]
+Returns:
+Point on the spline at the specified location [X, Y, Z]
 
-    """
+"""
 ```
 
 
@@ -98,16 +94,16 @@ Gets the X value of the spline at a location along the spline
 
 ```python
 def GetX(u):
-    """
-    Gets the X value of the spline at a location along the spline
+"""
+Gets the X value of the spline at a location along the spline
 
-    Args:
-        u (float): Location along the spline. 0.0 = start, 1.0 = end
+Args:
+u (float): Location along the spline. 0.0 = start, 1.0 = end
 
-    Returns:
-        X value of spline at the specified location
+Returns:
+X value of spline at the specified location
 
-    """
+"""
 ```
 
 
@@ -117,16 +113,16 @@ Gets the Y value of the spline at a location along the spline
 
 ```python
 def GetY(u):
-    """
-    Gets the Y value of the spline at a location along the spline
+"""
+Gets the Y value of the spline at a location along the spline
 
-    Args:
-        u (float): Location along the spline. 0.0 = start, 1.0 = end
+Args:
+u (float): Location along the spline. 0.0 = start, 1.0 = end
 
-    Returns:
-        Y value of spline at the specified location
+Returns:
+Y value of spline at the specified location
 
-    """
+"""
 ```
 
 
@@ -136,16 +132,16 @@ Gets the Z value of the spline at a location along the spline
 
 ```python
 def GetZ(u):
-    """
-    Gets the Z value of the spline at a location along the spline
+"""
+Gets the Z value of the spline at a location along the spline
 
-    Args:
-        u (float): Location along the spline. 0.0 = start, 1.0 = end
+Args:
+u (float): Location along the spline. 0.0 = start, 1.0 = end
 
-    Returns:
-        Y value of spline at the specified location
+Returns:
+Y value of spline at the specified location
 
-    """
+"""
 ```
 
 
@@ -155,16 +151,16 @@ Divides the Bspline up into segments
 
 ```python
 def Subdivide(segments):
-    """
-    Divides the Bspline up into segments
+"""
+Divides the Bspline up into segments
 
-    Args:
-        segments (int): Number of segments to obtain
+Args:
+segments (int): Number of segments to obtain
 
-    Returns:
-        List of points between segments [X1, Y1, Z1, X2, Y2, Z2, ...]
+Returns:
+List of points between segments [X1, Y1, Z1, X2, Y2, Z2, ...]
 
-    """
+"""
 ```
 
 
@@ -174,15 +170,14 @@ Divides the Bspline up into segments and gets the normal for each point
 
 ```python
 def SubdivideGetNormals(segments):
-    """
-    Divides the Bspline up into segments and gets the normal for each point
+"""
+Divides the Bspline up into segments and gets the normal for each point
 
-    Args:
-        segments (int): Number of segments to obtain
+Args:
+segments (int): Number of segments to obtain
 
-    Returns:
-        List of points between segments and normals [X1, Y1, Z1, A1, B1, C1, X2, Y2, Z2, A2, B2, C2, ...]
+Returns:
+List of points between segments and normals [X1, Y1, Z1, A1, B1, C1, X2, Y2, Z2, A2, B2, C2, ...]
 
-    """
+"""
 ```
-

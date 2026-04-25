@@ -1,8 +1,4 @@
-# Line3D
-
-[← Back to Classes](Classes) | [Documentation Home](README) | [Methods Index](Methods-Index) | [Properties Index](Properties-Index)
-
-- Namespace: `AlibreScript.API`  
+- Namespace: `AlibreScript.API`
 - Kind: `Class`
 
 ## Properties
@@ -40,14 +36,13 @@ Creates a new 3D line
 
 ```python
 def Line3D(start_point, end_point, is_reference):
-    """
-    Creates a new 3D line
+"""
+Creates a new 3D line
 
-    Args:
-        start_point (list): Location of the start point [x, y, z]
-        end_point (list): Location of the end point [x, y, z]
-        is_reference (bool): True if a reference line
+Args:
+start_point (list): Location of the start point [x, y, z]
+end_point (list): Location of the end point [x, y, z]
+is_reference (bool): True if a reference line
 
-    """
+"""
 ```
-

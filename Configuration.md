@@ -1,9 +1,17 @@
-# Configuration
+**Namespace:** `AlibreScript.API` | **Kind:** Class
 
-[← Back to Classes](Classes) | [Documentation Home](README) | [Methods Index](Methods-Index) | [Properties Index](Properties-Index)
+The Configuration class provides functionality for managing part and assembly configurations, including activation state and configuration locks.
 
-- Namespace: `AlibreScript.API`  
-- Kind: `Class`
+## Related Classes
+- [Part](Part.md) - Contains configurations
+- [Assembly](Assembly.md) - Assembly configurations
+- [GlobalParameters](GlobalParameters.md) - Configuration parameters
+- [LockTypes](LockTypes.md) - Lock type definitions
+- [Parameter](Parameter.md) - Configuration parameters
+
+## Quick Navigation
+- [Properties](Configuration.md#properties) - Configuration state and identity
+- [Methods](Configuration.md#methods) - Configuration operations
 
 ## Properties
 
@@ -24,12 +32,11 @@ Sets the locks on the configuration
 
 ```python
 def SetLocks(locks):
-    """
-    Sets the locks on the configuration
+"""
+Sets the locks on the configuration
 
-    Args:
-        locks (LockTypes): Locks to set
+Args:
+locks (LockTypes): Locks to set
 
-    """
+"""
 ```
-

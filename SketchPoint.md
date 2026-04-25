@@ -1,8 +1,4 @@
-# SketchPoint
-
-[← Back to Classes](Classes) | [Documentation Home](README) | [Methods Index](Methods-Index) | [Properties Index](Properties-Index)
-
-- Namespace: `AlibreScript.API`  
+- Namespace: `AlibreScript.API`
 - Kind: `Class`
 
 ## Properties
@@ -28,14 +24,13 @@ Creates a new sketch point which can be added to sketches
 
 ```python
 def SketchPoint(x, y, is_reference):
-    """
-    Creates a new sketch point which can be added to sketches
+"""
+Creates a new sketch point which can be added to sketches
 
-    Args:
-        x (float): X coordinate of sketch point
-        y (float): Y coordinate of sketch point
-        is_reference (bool): true to create a reference point, false to create a regular point
+Args:
+x (float): X coordinate of sketch point
+y (float): Y coordinate of sketch point
+is_reference (bool): true to create a reference point, false to create a regular point
 
-    """
+"""
 ```
-

@@ -1,9 +1,17 @@
-# CircularArc
+**Namespace:** `AlibreScript.API` | **Kind:** Class
 
-[← Back to Classes](Classes) | [Documentation Home](README) | [Methods Index](Methods-Index) | [Properties Index](Properties-Index)
+The CircularArc class provides functionality for creating and manipulating circular arc geometry within 2D sketches.
 
-- Namespace: `AlibreScript.API`  
-- Kind: `Class`
+## Related Classes
+- [CircularArc3D](CircularArc3D.md) - 3D circular arcs
+- [CircularArc.ArcType](CircularArc.ArcType.md) - Arc type definitions
+- [Circle](Circle.md) - Full circular geometry
+- [Sketch](Sketch.md) - Contains arc geometry
+- [EllipticalArc](EllipticalArc.md) - Elliptical arc geometry
+
+## Quick Navigation
+- [Properties](CircularArc.md#properties) - Arc properties and dimensions
+- [Methods](CircularArc.md#methods) - Available operations
 
 ## Properties
 
@@ -58,31 +66,30 @@ Creates an arc using the center, start point and end point
 
 ```python
 def CircularArc(center, start, end, is_reference):
-    """
-    Creates an arc using the center, start point and end point
+"""
+Creates an arc using the center, start point and end point
 
-    Args:
-        center (list): Center of the arc
-        start (list): Start point of the arc
-        end (list): End point of the arc
-        is_reference (bool): True to create a reference arc, false to create a regular arc
+Args:
+center (list): Center of the arc
+start (list): Start point of the arc
+end (list): End point of the arc
+is_reference (bool): True to create a reference arc, false to create a regular arc
 
-    """
+"""
 ```
 
 **Overload 2:**
 
 ```python
 def CircularArc(center, start, angle, is_reference):
-    """
-    Creates an arc using the center, start point and an angle
+"""
+Creates an arc using the center, start point and an angle
 
-    Args:
-        center (list): Location of center of arc
-        start (list): Location of start of arc
-        angle (float): Angle of arc
-        is_reference (bool): True if a reference arc, false if a regular arc
+Args:
+center (list): Location of center of arc
+start (list): Location of start of arc
+angle (float): Angle of arc
+is_reference (bool): True if a reference arc, false if a regular arc
 
-    """
+"""
 ```
-

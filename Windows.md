@@ -1,9 +1,18 @@
-# Windows
+**Namespace:** `AlibreScript.API` | **Kind:** Class
 
-[← Back to Classes](Classes) | [Documentation Home](README) | [All Classes](Classes)
+The Windows class provides functionality for managing Windows forms, dialogs, and user interface operations within the Alibre Design environment.
 
-- Namespace: `AlibreScript.API`  
-- Kind: `Class`
+## Related Classes
+- [WindowsInputTypes](WindowsInputTypes.md) - Input type definitions
+- [CSharp](CSharp.md) - C# integration utilities
+- [Part](Part.md), [Assembly](Assembly.md) - Use Windows operations
+- [GlobalParameters](GlobalParameters.md) - Windows for parameters
+
+## Quick Navigation
+- [Methods](Windows.md#methods) - All available operations
+- [Dialog Methods](Windows.md#dialog-methods) - File dialogs and user input
+- [Form Methods](Windows.md#form-methods) - Form management
+- [Display Methods](Windows.md#display-methods) - Window display operations
 
 ## Methods
 
@@ -14,13 +23,13 @@ Close all currently open forms for a specific session
 
 ```python
 def CloseForm(session_identifier):
-    """
-    Close all currently open forms for a specific session
+"""
+Close all currently open forms for a specific session
 
-    Args:
-        session_identifier (str): Identifier for session
+Args:
+session_identifier (str): Identifier for session
 
-    """
+"""
 ```
 
 
@@ -30,13 +39,13 @@ Disables an input
 
 ```python
 def DisableInput(index):
-    """
-    Disables an input
+"""
+Disables an input
 
-    Args:
-        index (int): Index of the input
+Args:
+index (int): Index of the input
 
-    """
+"""
 ```
 
 
@@ -46,13 +55,13 @@ Enables an input
 
 ```python
 def EnableInput(index):
-    """
-    Enables an input
+"""
+Enables an input
 
-    Args:
-        index (int): Index of the input
+Args:
+index (int): Index of the input
 
-    """
+"""
 ```
 
 
@@ -62,14 +71,14 @@ Shows an error window
 
 ```python
 def ErrorDialog(message, title):
-    """
-    Shows an error window
+"""
+Shows an error window
 
-    Args:
-        message (str): Error message
-        title (str): Title of window
+Args:
+message (str): Error message
+title (str): Title of window
 
-    """
+"""
 ```
 
 
@@ -79,16 +88,16 @@ Gets the currently displayed form for a specific session
 
 ```python
 def GetDisplayedForm(session_identifier):
-    """
-    Gets the currently displayed form for a specific session
+"""
+Gets the currently displayed form for a specific session
 
-    Args:
-        session_identifier (str): Identifier of session
+Args:
+session_identifier (str): Identifier of session
 
-    Returns:
-        Displayed form or null for none
+Returns:
+Displayed form or null for none
 
-    """
+"""
 ```
 
 
@@ -98,16 +107,16 @@ Gets the current value of an input
 
 ```python
 def GetInputValue(index):
-    """
-    Gets the current value of an input
+"""
+Gets the current value of an input
 
-    Args:
-        index (int): Index of the input
+Args:
+index (int): Index of the input
 
-    Returns:
-        Current value
+Returns:
+Current value
 
-    """
+"""
 ```
 
 
@@ -117,14 +126,14 @@ Shows an information window
 
 ```python
 def InfoDialog(message, title):
-    """
-    Shows an information window
+"""
+Shows an information window
 
-    Args:
-        message (str): Message to show
-        title (str): Title of window
+Args:
+message (str): Message to show
+title (str): Title of window
 
-    """
+"""
 ```
 
 
@@ -134,18 +143,18 @@ Prompts user to select a file
 
 ```python
 def OpenFileDialog(title, filter, default_extension):
-    """
-    Prompts user to select a file
+"""
+Prompts user to select a file
 
-    Args:
-        title (str): Title of dialog window
-        filter (str): File filter, example filter: 'Part Files|*.AD_PRT'
-        default_extension (str): Default file extension, e.g. '.AD_PRT'
+Args:
+title (str): Title of dialog window
+filter (str): File filter, example filter: 'Part Files|*.AD_PRT'
+default_extension (str): Default file extension, e.g. '.AD_PRT'
 
-    Returns:
-        Path and name of selected file or empty string if canceled
+Returns:
+Path and name of selected file or empty string if canceled
 
-    """
+"""
 ```
 
 
@@ -157,38 +166,38 @@ Shows a dialog prompting the user to enter values
 
 ```python
 def OptionsDialog(title, inputs, input_area_width):
-    """
-    Shows a dialog prompting the user to enter values
+"""
+Shows a dialog prompting the user to enter values
 
-    Args:
-        title (str): Title of dialog window
-        inputs (list): List of input definitions [[Name, Type, DefaultValue], [...]]
-        input_area_width (int): Width of input area, optional
+Args:
+title (str): Title of dialog window
+inputs (list): List of input definitions [[Name, Type, DefaultValue], [...]]
+input_area_width (int): Width of input area, optional
 
-    Returns:
-        List of entered values
+Returns:
+List of entered values
 
-    """
+"""
 ```
 
 **Overload 2:**
 
 ```python
 def OptionsDialog(title, inputs, input_area_width, input_changed_callback, update_user_interface_callback):
-    """
-    Shows a dialog prompting the user to enter values
+"""
+Shows a dialog prompting the user to enter values
 
-    Args:
-        title (str): Title of dialog window
-        inputs (list): List of input definitions\n [[Name, Type, DefaultValue, OptionalSettings], [...]]\n Example: ['Image', WindowsInputTypes.Image, 'Logo.png']
-        input_area_width (int): Width of input area
-        input_changed_callback (object): Function called when an input is changed
-        update_user_interface_callback (object): Function called after dialog is created to update the state of the dialog
+Args:
+title (str): Title of dialog window
+inputs (list): List of input definitions\n [[Name, Type, DefaultValue, OptionalSettings], [...]]\n Example: ['Image', WindowsInputTypes.Image, 'Logo.png']
+input_area_width (int): Width of input area
+input_changed_callback (object): Function called when an input is changed
+update_user_interface_callback (object): Function called after dialog is created to update the state of the dialog
 
-    Returns:
-        List of entered values
+Returns:
+List of entered values
 
-    """
+"""
 ```
 
 
@@ -198,17 +207,17 @@ Shows a question window
 
 ```python
 def QuestionDialog(question, title):
-    """
-    Shows a question window
+"""
+Shows a question window
 
-    Args:
-        question (str): Question to show
-        title (str): Title of window
+Args:
+question (str): Question to show
+title (str): Title of window
 
-    Returns:
-        true if 'yes' was clicked, false if 'no' was clicked
+Returns:
+true if 'yes' was clicked, false if 'no' was clicked
 
-    """
+"""
 ```
 
 
@@ -218,18 +227,18 @@ Prompts user to save a file
 
 ```python
 def SaveFileDialog(title, filter, default_extension):
-    """
-    Prompts user to save a file
+"""
+Prompts user to save a file
 
-    Args:
-        title (str): Title of dialog window
-        filter (str): File filter, example filter: 'Part Files|*.AD_PRT'
-        default_extension (str): Default file extension, e.g. '.AD_PRT'
+Args:
+title (str): Title of dialog window
+filter (str): File filter, example filter: 'Part Files|*.AD_PRT'
+default_extension (str): Default file extension, e.g. '.AD_PRT'
 
-    Returns:
-        Path and name of selected file or empty string if canceled
+Returns:
+Path and name of selected file or empty string if canceled
 
-    """
+"""
 ```
 
 
@@ -239,17 +248,17 @@ Prompts the user to select a folder
 
 ```python
 def SelectFolderDialog(current_folder, description):
-    """
-    Prompts the user to select a folder
+"""
+Prompts the user to select a folder
 
-    Args:
-        current_folder (str): The current folder, if any
-        description (str): Description of what is being chosen, shown to user
+Args:
+current_folder (str): The current folder, if any
+description (str): Description of what is being chosen, shown to user
 
-    Returns:
-        Path of selected folder or empty if canceled
+Returns:
+Path of selected folder or empty if canceled
 
-    """
+"""
 ```
 
 
@@ -259,14 +268,14 @@ Sets the current value for an input
 
 ```python
 def SetInputValue(index, value):
-    """
-    Sets the current value for an input
+"""
+Sets the current value for an input
 
-    Args:
-        index (int): Index of the input
-        value (object): Value to show
+Args:
+index (int): Index of the input
+value (object): Value to show
 
-    """
+"""
 ```
 
 
@@ -276,57 +285,56 @@ Updates the list of strings for a stringlist input
 
 ```python
 def SetStringList(index, strings):
-    """
-    Updates the list of strings for a stringlist input
+"""
+Updates the list of strings for a stringlist input
 
-    Args:
-        index (int): Index of the stringlist input
-        strings (object): New list of strings to show
+Args:
+index (int): Index of the stringlist input
+strings (object): New list of strings to show
 
-    """
+"""
 ```
 
 
 ### UtilityDialog
 
 Shows a dialog prompting the user to enter values
-            The dialog remains open until the user clicks on the close button
-            A callback function is called to give the input values to the script
+The dialog remains open until the user clicks on the close button
+A callback function is called to give the input values to the script
 
 **Overload 1:**
 
 ```python
 def UtilityDialog(title, action_button_text, action_button_callback, input_changed_callback, inputs, input_area_width):
-    """
-    Shows a dialog prompting the user to enter values The dialog remains open until the user clicks on the close button A callback function is called to give the input values to the script
+"""
+Shows a dialog prompting the user to enter values The dialog remains open until the user clicks on the close button A callback function is called to give the input values to the script
 
-    Args:
-        title (str): Title of dialog window
-        action_button_text (str): Text for action button
-        action_button_callback (object): Function called when the action button is clicked
-        input_changed_callback (object): Function called when an input is changed
-        inputs (list): List of input definitions [[Name, Type, DefaultValue, OptionalSettings], [...]]
-        input_area_width (int): Width of dialog input area, optional
+Args:
+title (str): Title of dialog window
+action_button_text (str): Text for action button
+action_button_callback (object): Function called when the action button is clicked
+input_changed_callback (object): Function called when an input is changed
+inputs (list): List of input definitions [[Name, Type, DefaultValue, OptionalSettings], [...]]
+input_area_width (int): Width of dialog input area, optional
 
-    """
+"""
 ```
 
 **Overload 2:**
 
 ```python
 def UtilityDialog(title, action_button_text, action_button_callback, input_changed_callback, inputs, input_area_width, update_user_interface_callback):
-    """
-    Shows a dialog prompting the user to enter values The dialog remains open until the user clicks on the close button A callback function is called to give the input values to the script
+"""
+Shows a dialog prompting the user to enter values The dialog remains open until the user clicks on the close button A callback function is called to give the input values to the script
 
-    Args:
-        title (str): Title of dialog window
-        action_button_text (str): Text for action button
-        action_button_callback (object): Function called when the action button is clicked
-        input_changed_callback (object): Function called when an input is changed
-        inputs (list): List of input definitions\n [[Name, Type, DefaultValue, OptionalSettings], [...]]\n Example: ['Image', WindowsInputTypes.Image, 'Logo.png']
-        input_area_width (int): Width of dialog input area
-        update_user_interface_callback (object): Function called after dialog is created to update the state of the dialog
+Args:
+title (str): Title of dialog window
+action_button_text (str): Text for action button
+action_button_callback (object): Function called when the action button is clicked
+input_changed_callback (object): Function called when an input is changed
+inputs (list): List of input definitions\n [[Name, Type, DefaultValue, OptionalSettings], [...]]\n Example: ['Image', WindowsInputTypes.Image, 'Logo.png']
+input_area_width (int): Width of dialog input area
+update_user_interface_callback (object): Function called after dialog is created to update the state of the dialog
 
-    """
+"""
 ```
-

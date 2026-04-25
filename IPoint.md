@@ -1,9 +1,16 @@
-# IPoint
+**Namespace:** `AlibreScript.API` | **Kind:** Interface
 
-[← Back to Classes](Classes) | [Documentation Home](README) | [Interfaces](Interfaces)
+The IPoint interface defines the contract for point operations and properties, providing a fundamental interface for all point-based geometry operations throughout the API.
 
-- Namespace: `AlibreScript.API`  
-- Kind: `Interface`
+## Related Classes
+- [Point](Point.md) - Concrete point implementation
+- [SketchPoint](SketchPoint.md) - 2D sketch points
+- [SketchPoint3D](SketchPoint3D.md) - 3D sketch points
+- [PolylinePoint](PolylinePoint.md) - Polyline points
+- [IAxis](IAxis.md), [IPlane](IPlane.md) - Related interfaces
+
+## Quick Navigation
+- [Methods](IPoint.md#methods) - Interface operations
 
 ## Methods
 
@@ -20,4 +27,3 @@ Low level object that represents the point
 ```python
 Object PointObject()
 ```
-

@@ -1,8 +1,4 @@
-# TwoD
-
-[← Back to Classes](Classes) | [Documentation Home](README) | [Methods Index](Methods-Index) | [Properties Index](Properties-Index)
-
-- Namespace: `AlibreScript.API`  
+- Namespace: `AlibreScript.API`
 - Kind: `Class`
 
 ## Methods
@@ -14,16 +10,16 @@ Gets a vector that is perpendicular to a vector
 
 ```python
 def GetPerpendicularVector(vector):
-    """
-    Gets a vector that is perpendicular to a vector
+"""
+Gets a vector that is perpendicular to a vector
 
-    Args:
-        vector (list): Vector [X, Y]
+Args:
+vector (list): Vector [X, Y]
 
-    Returns:
-        Vector that is perpendicular [X, Y]
+Returns:
+Vector that is perpendicular [X, Y]
 
-    """
+"""
 ```
 
 
@@ -33,16 +29,16 @@ Normalizes a vector
 
 ```python
 def NormalizeVector(vector):
-    """
-    Normalizes a vector
+"""
+Normalizes a vector
 
-    Args:
-        vector (list): Vector [X, Y]
+Args:
+vector (list): Vector [X, Y]
 
-    Returns:
-        Normalized vector [X, Y]
+Returns:
+Normalized vector [X, Y]
 
-    """
+"""
 ```
 
 
@@ -52,16 +48,15 @@ Rotates a point
 
 ```python
 def RotatePoint(point, angle):
-    """
-    Rotates a point
+"""
+Rotates a point
 
-    Args:
-        point (list): Point to rotate as [X, Y]
-        angle (float): Angle to rotate in degrees
+Args:
+point (list): Point to rotate as [X, Y]
+angle (float): Angle to rotate in degrees
 
-    Returns:
-        Rotated point as [RX, RY]
+Returns:
+Rotated point as [RX, RY]
 
-    """
+"""
 ```
-

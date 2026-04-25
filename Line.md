@@ -1,9 +1,17 @@
-# Line
+**Namespace:** `AlibreScript.API` | **Kind:** Class
 
-[← Back to Classes](Classes) | [Documentation Home](README) | [Methods Index](Methods-Index) | [Properties Index](Properties-Index)
+The Line class provides functionality for creating and manipulating linear geometry within 2D sketches.
 
-- Namespace: `AlibreScript.API`  
-- Kind: `Class`
+## Related Classes
+- [Line3D](Line3D.md) - 3D line operations
+- [Sketch](Sketch.md) - Contains line geometry
+- [SketchPoint](SketchPoint.md) - Line endpoints
+- [Polyline](Polyline.md) - Multi-segment lines
+- [Circle](Circle.md), [CircularArc](CircularArc.md) - Curved geometry
+
+## Quick Navigation
+- [Properties](Line.md#properties) - Line properties and dimensions
+- [Methods](Line.md#methods) - Available operations
 
 ## Properties
 
@@ -40,14 +48,13 @@ Creates a new 2D line
 
 ```python
 def Line(start_point, end_point, is_reference):
-    """
-    Creates a new 2D line
+"""
+Creates a new 2D line
 
-    Args:
-        start_point (list): Location of the start point [x, y]
-        end_point (list): Location of the end point [x, y]
-        is_reference (bool): True if a reference line
+Args:
+start_point (list): Location of the start point [x, y]
+end_point (list): Location of the end point [x, y]
+is_reference (bool): True if a reference line
 
-    """
+"""
 ```
-

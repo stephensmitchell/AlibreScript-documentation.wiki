@@ -1,8 +1,4 @@
-# Face
-
-[← Back to Classes](Classes) | [Documentation Home](README) | [Methods Index](Methods-Index) | [Properties Index](Properties-Index)
-
-- Namespace: `AlibreScript.API`  
+- Namespace: `AlibreScript.API`
 - Kind: `Class`
 
 ## Properties
@@ -20,16 +16,16 @@ Gets the distance from this face to another face
 
 ```python
 def DistanceTo(other_face):
-    """
-    Gets the distance from this face to another face
+"""
+Gets the distance from this face to another face
 
-    Args:
-        other_face (Face): The other face to measure to
+Args:
+other_face (Face): The other face to measure to
 
-    Returns:
-        The distance between faces
+Returns:
+The distance between faces
 
-    """
+"""
 ```
 
 
@@ -39,15 +35,14 @@ Checks if another face is parallel to this one
 
 ```python
 def IsParallel(other_face):
-    """
-    Checks if another face is parallel to this one
+"""
+Checks if another face is parallel to this one
 
-    Args:
-        other_face (Face): The other face to check
+Args:
+other_face (Face): The other face to check
 
-    Returns:
-        true if the faces are parallel
+Returns:
+true if the faces are parallel
 
-    """
+"""
 ```
-

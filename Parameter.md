@@ -1,9 +1,17 @@
-# Parameter
+**Namespace:** `AlibreScript.API` | **Kind:** Class
 
-[← Back to Classes](Classes) | [Documentation Home](README) | [All Classes](Classes)
+The Parameter class provides functionality for managing individual parameters including equations, units, Excel linkages, and parameter relationships.
 
-- Namespace: `AlibreScript.API`  
-- Kind: `Class`
+## Related Classes
+- [GlobalParameters](GlobalParameters.md) - Parameter collections
+- [ParameterTypes](ParameterTypes.md) - Parameter type definitions
+- [ParameterUnits](ParameterUnits.md) - Unit definitions
+- [Configuration](Configuration.md) - Parameter configurations
+- [Part](Part.md), [Assembly](Assembly.md) - Use parameters
+
+## Quick Navigation
+- [Properties](Parameter.md#properties) - Parameter attributes and linkages
+- [Methods](Parameter.md#methods) - Parameter operations
 
 ## Properties
 
@@ -56,15 +64,14 @@ Attaches the parameter to a cell in an Ezcel spreadsheet
 
 ```python
 def AttachToExcel(document, sheet, cell, units):
-    """
-    Attaches the parameter to a cell in an Ezcel spreadsheet
+"""
+Attaches the parameter to a cell in an Ezcel spreadsheet
 
-    Args:
-        document (str): Path and name of Excel spreadsheet
-        sheet (str): Name of sheet to use
-        cell (str): Cell to use
-        units (UnitTypes): Units used in the cell
+Args:
+document (str): Path and name of Excel spreadsheet
+sheet (str): Name of sheet to use
+cell (str): Cell to use
+units (UnitTypes): Units used in the cell
 
-    """
+"""
 ```
-

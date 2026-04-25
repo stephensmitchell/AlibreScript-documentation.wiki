@@ -1,8 +1,4 @@
-# SketchPoint3D
-
-[← Back to Classes](Classes) | [Documentation Home](README) | [Methods Index](Methods-Index) | [Properties Index](Properties-Index)
-
-- Namespace: `AlibreScript.API`  
+- Namespace: `AlibreScript.API`
 - Kind: `Class`
 
 ## Properties
@@ -32,15 +28,14 @@ Creates a new 3D sketch point which can be added to sketches
 
 ```python
 def SketchPoint3D(x, y, z, is_reference):
-    """
-    Creates a new 3D sketch point which can be added to sketches
+"""
+Creates a new 3D sketch point which can be added to sketches
 
-    Args:
-        x (float): X coordinate of point
-        y (float): Y coordinate of point
-        z (float): Z coordinate of point
-        is_reference (bool): true to create a reference point, false to create a regular point
+Args:
+x (float): X coordinate of point
+y (float): Y coordinate of point
+z (float): Z coordinate of point
+is_reference (bool): true to create a reference point, false to create a regular point
 
-    """
+"""
 ```
-

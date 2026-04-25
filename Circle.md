@@ -1,9 +1,43 @@
-# Circle
+**Namespace:** `AlibreScript.API` | **Kind:** Class
 
-[← Back to Classes](Classes) | [Documentation Home](README) | [All Classes](Classes)
+The Circle class provides functionality for creating and manipulating circular geometry within sketches and 3D space.
 
-- Namespace: `AlibreScript.API`  
-- Kind: `Class`
+## Practical Usage
+
+Circles are fundamental geometric elements in Alibre Design scripting. They're commonly used for:
+- **Holes and circular features** in mechanical parts
+- **Circular patterns** and geometric layouts
+- **Constraint references** for assembly positioning
+- **Measurement and inspection** points
+
+## Common Coding Patterns
+
+```python
+# Create a simple circle for a hole
+center_point = [0, 0]
+hole_radius = 5.0
+hole_circle = Circle(center_point, hole_radius, False)
+sketch.AddCircle(hole_circle)
+
+# Create reference circles for constraints
+ref_circle = Circle([10, 10], 2.5, True) # Reference circle
+sketch.AddCircle(ref_circle)
+
+# Access circle properties for calculations
+circle_area = 3.14159 * (circle.Radius ** 2)
+circumference = circle.Length
+```
+
+## Related Classes
+- [Sketch](Sketch.md) - Contains circle geometry
+- [CircularArc](CircularArc.md) - Arc-based circular geometry
+- [Ellipse](Ellipse.md) - Elliptical geometry
+- [Point](Point.md) - Center point handling
+- [Line](Line.md) - Linear geometry
+
+## Quick Navigation
+- [Properties](Circle.md#properties) - Circle properties and dimensions
+- [Methods](Circle.md#methods) - Available operations
 
 ## Properties
 
@@ -36,14 +70,13 @@ Creates a 2D circle which can be added to sketches
 
 ```python
 def Circle(center, radius, is_reference):
-    """
-    Creates a 2D circle which can be added to sketches
+"""
+Creates a 2D circle which can be added to sketches
 
-    Args:
-        center (list): Center of the circle as a python list [x, y]
-        radius (float): Radius of circle
-        is_reference (bool): True to create a reference circle
+Args:
+center (list): Center of the circle as a python list [x, y]
+radius (float): Radius of circle
+is_reference (bool): True to create a reference circle
 
-    """
+"""
 ```
-

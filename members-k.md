@@ -1,8 +1,4 @@
-# Members Index - K
-
-[← Back to Members Index](Members-Index) | [Documentation Home](README) | [All Classes](Classes)
-
-- **Property** [Keywords](Assembly#keywords) in [Assembly](Assembly)
-- **Property** [Keywords](Part#keywords) in [Part](Part)
-- **Property** [KnotVectors](Bspline#knotvectors) in [Bspline](Bspline)
-- **Property** [KnotVectors](Bspline3D#knotvectors) in [Bspline3D](Bspline3D)
+- **Property** [Keywords](Assembly.md#keywords) in [Assembly](Assembly.md)
+- **Property** [Keywords](Part.md#keywords) in [Part](Part.md)
+- **Property** [KnotVectors](Bspline.md#knotvectors) in [Bspline](Bspline.md)
+- **Property** [KnotVectors](Bspline3D.md#knotvectors) in [Bspline3D](Bspline3D.md)

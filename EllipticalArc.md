@@ -1,8 +1,4 @@
-# EllipticalArc
-
-[← Back to Classes](Classes) | [Documentation Home](README) | [Methods Index](Methods-Index) | [Properties Index](Properties-Index)
-
-- Namespace: `AlibreScript.API`  
+- Namespace: `AlibreScript.API`
 - Kind: `Class`
 
 ## Properties
@@ -56,18 +52,17 @@ Creates an elliptical arc
 
 ```python
 def EllipticalArc(center, start, end, major_radius, major_axis_angle, minor_major_ratio, is_reference):
-    """
-    Creates an elliptical arc
+"""
+Creates an elliptical arc
 
-    Args:
-        center (list): Center of the elliptical arc
-        start (list): The start point for the arc
-        end (list): The end point for the arc
-        major_radius (float): Radius on the major axis
-        major_axis_angle (float): Angle of the major axis in degrees
-        minor_major_ratio (float): Radius on the minor axis as a ratio of the major radius
-        is_reference (bool): True to create a reference arc, false to create a regular arc
+Args:
+center (list): Center of the elliptical arc
+start (list): The start point for the arc
+end (list): The end point for the arc
+major_radius (float): Radius on the major axis
+major_axis_angle (float): Angle of the major axis in degrees
+minor_major_ratio (float): Radius on the minor axis as a ratio of the major radius
+is_reference (bool): True to create a reference arc, false to create a regular arc
 
-    """
+"""
 ```
-
