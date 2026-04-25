@@ -10,6 +10,3 @@ Welcome to the AlibreScript API documentation for IronPython 2.7.10. This docume
 - [Properties Index](Properties-Index)
 - [Members Index](Members-Index)
 - [Class List](Class-List)
-
-> [!TIP]
-> Use the links above to explore namespaces and types in the AlibreScript API.
