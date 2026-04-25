@@ -1,43 +1,43 @@
-Home | [Classes](Classes.md) | [Methods](Methods-Index.md) | [Properties](Properties-Index.md) | [Members](Members-Index.md)
+Home | [Classes](Classes) | [Methods](Methods-Index) | [Properties](Properties-Index) | [Members](Members-Index)
 
 ## Main Sections
-- [Classes](Classes.md) - All available classes
-- [Methods Index](Methods-Index.md) - Alphabetical method reference
-- [Properties Index](Properties-Index.md) - Property documentation
-- [Members Index](Members-Index.md) - Member listings A-Z
-- [Namespaces](Namespaces.md) - API namespace structure
-- [Class List](Class-List.md) - Organized class listing
+- [Classes](Classes) - All available classes
+- [Methods Index](Methods-Index) - Alphabetical method reference
+- [Properties Index](Properties-Index) - Property documentation
+- [Members Index](Members-Index) - Member listings A-Z
+- [Namespaces](Namespaces) - API namespace structure
+- [Class List](Class-List) - Organized class listing
 
 ## Browse by Category
 
 ### Assembly & Parts
-- [Assembly](Assembly.md) - Main assembly operations
-- [AssembledPart](AssembledPart.md) - Individual part handling
-- [AssembledSubAssembly](AssembledSubAssembly.md) - Sub-assembly management
-- [Part](Part.md) - Part creation and manipulation
-- [Feature](Feature.md) - Feature operations
+- [Assembly](Assembly) - Main assembly operations
+- [AssembledPart](AssembledPart) - Individual part handling
+- [AssembledSubAssembly](AssembledSubAssembly) - Sub-assembly management
+- [Part](Part) - Part creation and manipulation
+- [Feature](Feature) - Feature operations
 
 ### Sketching & Drawing
-- [Sketch](Sketch.md) - 2D sketching operations
-- [Sketch3D](Sketch3D.md) - 3D sketch functionality
-- [SketchPoint](SketchPoint.md) / [SketchPoint3D](SketchPoint3D.md) - Point handling
-- [TwoD](TwoD.md) / [ThreeD](ThreeD.md) - Dimension handling
+- [Sketch](Sketch) - 2D sketching operations
+- [Sketch3D](Sketch3D) - 3D sketch functionality
+- [SketchPoint](SketchPoint) / [SketchPoint3D](SketchPoint3D) - Point handling
+- [TwoD](TwoD) / [ThreeD](ThreeD) - Dimension handling
 
 ### Geometry & Shapes
-- [Line](Line.md) / [Line3D](Line3D.md) - Line creation
-- [Circle](Circle.md) - Circle operations
-- [CircularArc](CircularArc.md) / [CircularArc3D](CircularArc3D.md) - Arc handling
-- [Ellipse](Ellipse.md) / [EllipticalArc](EllipticalArc.md) - Ellipse operations
-- [Polyline](Polyline.md) / [Polyline3D](Polyline3D.md) - Multi-segment lines
-- [Bspline](Bspline.md) / [Bspline3D](Bspline3D.md) - Spline curves
+- [Line](Line) / [Line3D](Line3D) - Line creation
+- [Circle](Circle) - Circle operations
+- [CircularArc](CircularArc) / [CircularArc3D](CircularArc3D) - Arc handling
+- [Ellipse](Ellipse) / [EllipticalArc](EllipticalArc) - Ellipse operations
+- [Polyline](Polyline) / [Polyline3D](Polyline3D) - Multi-segment lines
+- [Bspline](Bspline) / [Bspline3D](Bspline3D) - Spline curves
 
 ### Configuration & Parameters
-- [Configuration](Configuration.md) - Configuration management
-- [GlobalParameters](GlobalParameters.md) - Global parameter handling
-- [Parameter](Parameter.md) - Individual parameters
-- [ParameterTypes](ParameterTypes.md) / [ParameterUnits](ParameterUnits.md) - Parameter definitions
+- [Configuration](Configuration) - Configuration management
+- [GlobalParameters](GlobalParameters) - Global parameter handling
+- [Parameter](Parameter) - Individual parameters
+- [ParameterTypes](ParameterTypes) / [ParameterUnits](ParameterUnits) - Parameter definitions
 
 ### Utilities & Interfaces
-- [Windows](Windows.md) - Window operations
-- [CSharp](CSharp.md) - C# integration
-- [IAxis](IAxis.md) / [IPlane](IPlane.md) / [IPoint](IPoint.md) - Core interfaces
+- [Windows](Windows) - Window operations
+- [CSharp](CSharp) - C# integration
+- [IAxis](IAxis) / [IPlane](IPlane) / [IPoint](IPoint) - Core interfaces

@@ -3,16 +3,16 @@
 The Windows class provides functionality for managing Windows forms, dialogs, and user interface operations within the Alibre Design environment.
 
 ## Related Classes
-- [WindowsInputTypes](WindowsInputTypes.md) - Input type definitions
-- [CSharp](CSharp.md) - C# integration utilities
-- [Part](Part.md), [Assembly](Assembly.md) - Use Windows operations
-- [GlobalParameters](GlobalParameters.md) - Windows for parameters
+- [WindowsInputTypes](WindowsInputTypes) - Input type definitions
+- [CSharp](CSharp) - C# integration utilities
+- [Part](Part), [Assembly](Assembly) - Use Windows operations
+- [GlobalParameters](GlobalParameters) - Windows for parameters
 
 ## Quick Navigation
-- [Methods](Windows.md#methods) - All available operations
-- [Dialog Methods](Windows.md#dialog-methods) - File dialogs and user input
-- [Form Methods](Windows.md#form-methods) - Form management
-- [Display Methods](Windows.md#display-methods) - Window display operations
+- [Methods](Windows#methods) - All available operations
+- [Dialog Methods](Windows#dialog-methods) - File dialogs and user input
+- [Form Methods](Windows#form-methods) - Form management
+- [Display Methods](Windows#display-methods) - Window display operations
 
 ## Methods
 

@@ -37,18 +37,18 @@ assembly.Save("Final assembly saved")
 ```
 
 ## Related Classes
-- [AssembledPart](AssembledPart.md) - Individual parts within assembly
-- [AssembledSubAssembly](AssembledSubAssembly.md) - Sub-assemblies within assembly
-- [Part](Part.md) - Base part functionality
-- [Assembly.ConstraintBoundsType](Assembly.ConstraintBoundsType.md) - Constraint definitions
-- [Configuration](Configuration.md) - Assembly configurations
+- [AssembledPart](AssembledPart) - Individual parts within assembly
+- [AssembledSubAssembly](AssembledSubAssembly) - Sub-assemblies within assembly
+- [Part](Part) - Base part functionality
+- [Assembly.ConstraintBoundsType](Assembly.ConstraintBoundsType) - Constraint definitions
+- [Configuration](Configuration) - Assembly configurations
 
 ## Quick Navigation
-- [Properties](Assembly.md#properties) - Assembly properties and metadata
-- [Methods](Assembly.md#methods) - Available operations
-- [Constraint Methods](Assembly.md#constraint-methods) - Assembly constraints
-- [Component Methods](Assembly.md#component-methods) - Managing parts and sub-assemblies
-- [File Operations](Assembly.md#file-operations) - Save, export, import
+- [Properties](Assembly#properties) - Assembly properties and metadata
+- [Methods](Assembly#methods) - Available operations
+- [Constraint Methods](Assembly#constraint-methods) - Assembly constraints
+- [Component Methods](Assembly#component-methods) - Managing parts and sub-assemblies
+- [File Operations](Assembly#file-operations) - Save, export, import
 
 ## Properties
 

@@ -3,18 +3,18 @@
 The Sketch3D class provides functionality for 3D sketching operations including creating spatial geometric figures and managing 3D sketch elements.
 
 ## Related Classes
-- [Sketch](Sketch.md) - 2D sketching operations
-- [SketchPoint3D](SketchPoint3D.md) - 3D sketch points
-- [Line3D](Line3D.md), [CircularArc3D](CircularArc3D.md) - 3D sketch geometry
-- [Bspline3D](Bspline3D.md) - 3D spline curves
-- [Part](Part.md) - Contains 3D sketches
+- [Sketch](Sketch) - 2D sketching operations
+- [SketchPoint3D](SketchPoint3D) - 3D sketch points
+- [Line3D](Line3D), [CircularArc3D](CircularArc3D) - 3D sketch geometry
+- [Bspline3D](Bspline3D) - 3D spline curves
+- [Part](Part) - Contains 3D sketches
 
 ## Quick Navigation
-- [Properties](Sketch3D.md#properties) - Sketch properties
-- [Methods](Sketch3D.md#methods) - All available operations
-- [Arc Methods](Sketch3D.md#arc-methods) - 3D arc operations
-- [Line Methods](Sketch3D.md#line-methods) - 3D line creation
-- [Spline Methods](Sketch3D.md#spline-methods) - 3D curve operations
+- [Properties](Sketch3D#properties) - Sketch properties
+- [Methods](Sketch3D#methods) - All available operations
+- [Arc Methods](Sketch3D#arc-methods) - 3D arc operations
+- [Line Methods](Sketch3D#line-methods) - 3D line creation
+- [Spline Methods](Sketch3D#spline-methods) - 3D curve operations
 
 ## Properties
 

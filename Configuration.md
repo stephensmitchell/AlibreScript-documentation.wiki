@@ -3,15 +3,15 @@
 The Configuration class provides functionality for managing part and assembly configurations, including activation state and configuration locks.
 
 ## Related Classes
-- [Part](Part.md) - Contains configurations
-- [Assembly](Assembly.md) - Assembly configurations
-- [GlobalParameters](GlobalParameters.md) - Configuration parameters
-- [LockTypes](LockTypes.md) - Lock type definitions
-- [Parameter](Parameter.md) - Configuration parameters
+- [Part](Part) - Contains configurations
+- [Assembly](Assembly) - Assembly configurations
+- [GlobalParameters](GlobalParameters) - Configuration parameters
+- [LockTypes](LockTypes) - Lock type definitions
+- [Parameter](Parameter) - Configuration parameters
 
 ## Quick Navigation
-- [Properties](Configuration.md#properties) - Configuration state and identity
-- [Methods](Configuration.md#methods) - Configuration operations
+- [Properties](Configuration#properties) - Configuration state and identity
+- [Methods](Configuration#methods) - Configuration operations
 
 ## Properties
 

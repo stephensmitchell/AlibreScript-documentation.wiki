@@ -3,17 +3,17 @@
 The GlobalParameters class provides comprehensive functionality for managing global parameters, configurations, and parameter relationships across parts and assemblies.
 
 ## Related Classes
-- [Parameter](Parameter.md) - Individual parameter management
-- [Configuration](Configuration.md) - Configuration operations
-- [ParameterTypes](ParameterTypes.md) - Parameter type definitions
-- [ParameterUnits](ParameterUnits.md) - Parameter unit definitions
-- [Part](Part.md), [Assembly](Assembly.md) - Use global parameters
+- [Parameter](Parameter) - Individual parameter management
+- [Configuration](Configuration) - Configuration operations
+- [ParameterTypes](ParameterTypes) - Parameter type definitions
+- [ParameterUnits](ParameterUnits) - Parameter unit definitions
+- [Part](Part), [Assembly](Assembly) - Use global parameters
 
 ## Quick Navigation
-- [Properties](GlobalParameters.md#properties) - Parameter collections and identity
-- [Methods](GlobalParameters.md#methods) - Parameter operations
-- [Configuration Methods](GlobalParameters.md#configuration-methods) - Configuration management
-- [File Operations](GlobalParameters.md#file-operations) - Save and load operations
+- [Properties](GlobalParameters#properties) - Parameter collections and identity
+- [Methods](GlobalParameters#methods) - Parameter operations
+- [Configuration Methods](GlobalParameters#configuration-methods) - Configuration management
+- [File Operations](GlobalParameters#file-operations) - Save and load operations
 
 ## Properties
 

@@ -1,10 +1,10 @@
 *Complete alphabetical listing of all classes in the AlibreScript API with descriptions*
 
 ## Quick Navigation
-- [Categorized Classes](Classes.md) - Browse classes by functionality
-- [Search Methods](Methods-Index.md) - Find specific methods
-- [Property Reference](Properties-Index.md) - Browse properties
-- [Core Interfaces](Interfaces.md) - Interface definitions
+- [Categorized Classes](Classes) - Browse classes by functionality
+- [Search Methods](Methods-Index) - Find specific methods
+- [Property Reference](Properties-Index) - Browse properties
+- [Core Interfaces](Interfaces) - Interface definitions
 
 ## Complete Class Reference
 

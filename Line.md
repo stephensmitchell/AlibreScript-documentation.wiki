@@ -3,15 +3,15 @@
 The Line class provides functionality for creating and manipulating linear geometry within 2D sketches.
 
 ## Related Classes
-- [Line3D](Line3D.md) - 3D line operations
-- [Sketch](Sketch.md) - Contains line geometry
-- [SketchPoint](SketchPoint.md) - Line endpoints
-- [Polyline](Polyline.md) - Multi-segment lines
-- [Circle](Circle.md), [CircularArc](CircularArc.md) - Curved geometry
+- [Line3D](Line3D) - 3D line operations
+- [Sketch](Sketch) - Contains line geometry
+- [SketchPoint](SketchPoint) - Line endpoints
+- [Polyline](Polyline) - Multi-segment lines
+- [Circle](Circle), [CircularArc](CircularArc) - Curved geometry
 
 ## Quick Navigation
-- [Properties](Line.md#properties) - Line properties and dimensions
-- [Methods](Line.md#methods) - Available operations
+- [Properties](Line#properties) - Line properties and dimensions
+- [Methods](Line#methods) - Available operations
 
 ## Properties
 

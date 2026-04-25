@@ -3,15 +3,15 @@
 The Parameter class provides functionality for managing individual parameters including equations, units, Excel linkages, and parameter relationships.
 
 ## Related Classes
-- [GlobalParameters](GlobalParameters.md) - Parameter collections
-- [ParameterTypes](ParameterTypes.md) - Parameter type definitions
-- [ParameterUnits](ParameterUnits.md) - Unit definitions
-- [Configuration](Configuration.md) - Parameter configurations
-- [Part](Part.md), [Assembly](Assembly.md) - Use parameters
+- [GlobalParameters](GlobalParameters) - Parameter collections
+- [ParameterTypes](ParameterTypes) - Parameter type definitions
+- [ParameterUnits](ParameterUnits) - Unit definitions
+- [Configuration](Configuration) - Parameter configurations
+- [Part](Part), [Assembly](Assembly) - Use parameters
 
 ## Quick Navigation
-- [Properties](Parameter.md#properties) - Parameter attributes and linkages
-- [Methods](Parameter.md#methods) - Parameter operations
+- [Properties](Parameter#properties) - Parameter attributes and linkages
+- [Methods](Parameter#methods) - Parameter operations
 
 ## Properties
 

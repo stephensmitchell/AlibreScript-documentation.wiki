@@ -3,14 +3,14 @@
 The Feature class provides functionality for managing part features including operations, appearance, and feature properties.
 
 ## Related Classes
-- [Part](Part.md) - Contains features
-- [Assembly](Assembly.md) - Assembly feature operations
-- [Sketch](Sketch.md) - Sketch-based features
-- [Configuration](Configuration.md) - Feature configurations
+- [Part](Part) - Contains features
+- [Assembly](Assembly) - Assembly feature operations
+- [Sketch](Sketch) - Sketch-based features
+- [Configuration](Configuration) - Feature configurations
 
 ## Quick Navigation
-- [Properties](Feature.md#properties) - Feature identity and attributes
-- [Methods](Feature.md#methods) - Feature operations and styling
+- [Properties](Feature#properties) - Feature identity and attributes
+- [Methods](Feature#methods) - Feature operations and styling
 
 ## Properties
 

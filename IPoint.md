@@ -3,14 +3,14 @@
 The IPoint interface defines the contract for point operations and properties, providing a fundamental interface for all point-based geometry operations throughout the API.
 
 ## Related Classes
-- [Point](Point.md) - Concrete point implementation
-- [SketchPoint](SketchPoint.md) - 2D sketch points
-- [SketchPoint3D](SketchPoint3D.md) - 3D sketch points
-- [PolylinePoint](PolylinePoint.md) - Polyline points
-- [IAxis](IAxis.md), [IPlane](IPlane.md) - Related interfaces
+- [Point](Point) - Concrete point implementation
+- [SketchPoint](SketchPoint) - 2D sketch points
+- [SketchPoint3D](SketchPoint3D) - 3D sketch points
+- [PolylinePoint](PolylinePoint) - Polyline points
+- [IAxis](IAxis), [IPlane](IPlane) - Related interfaces
 
 ## Quick Navigation
-- [Methods](IPoint.md#methods) - Interface operations
+- [Methods](IPoint#methods) - Interface operations
 
 ## Methods
 

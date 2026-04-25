@@ -3,14 +3,14 @@
 The IAxis interface defines the contract for axis operations and properties, providing a consistent interface for geometric axis definitions and transformations.
 
 ## Related Classes
-- [Axis](Axis.md) - Concrete axis implementation
-- [IPlane](IPlane.md) - Related plane interface
-- [IPoint](IPoint.md) - Related point interface
-- [Part](Part.md) - Contains axis elements
-- [Assembly](Assembly.md) - Assembly axis operations
+- [Axis](Axis) - Concrete axis implementation
+- [IPlane](IPlane) - Related plane interface
+- [IPoint](IPoint) - Related point interface
+- [Part](Part) - Contains axis elements
+- [Assembly](Assembly) - Assembly axis operations
 
 ## Quick Navigation
-- [Methods](IAxis.md#methods) - Interface operations
+- [Methods](IAxis#methods) - Interface operations
 
 ## Methods
 

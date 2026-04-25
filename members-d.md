@@ -3,32 +3,32 @@
 ## Key Categories in "D"
 
 ### Object Properties
-- [Density](Assembly.md#density) - Material density properties
-- [Description](Assembly.md#description) - Object descriptions
-- [DocumentNumber](Assembly.md#documentnumber) - Document identification
-- [Diameter](Edge.md#diameter) - Edge diameter properties
+- [Density](Assembly#density) - Material density properties
+- [Description](Assembly#description) - Object descriptions
+- [DocumentNumber](Assembly#documentnumber) - Document identification
+- [Diameter](Edge#diameter) - Edge diameter properties
 
 ### Display & UI Methods
-- [DisplayUnits](Assembly.md#displayunits) - Unit display settings
-- [DisableInput](Windows.md#disableinput) - Input management
-- [DistanceTo](Face.md#distanceto) - Distance measurements
+- [DisplayUnits](Assembly#displayunits) - Unit display settings
+- [DisableInput](Windows#disableinput) - Input management
+- [DistanceTo](Face#distanceto) - Distance measurements
 
 ### Duplication Methods
-- [DuplicatePart](Assembly.md#duplicatepart) - Part duplication
-- [DuplicateSubAssembly](Assembly.md#duplicatesubassembly) - Sub-assembly duplication
+- [DuplicatePart](Assembly#duplicatepart) - Part duplication
+- [DuplicateSubAssembly](Assembly#duplicatesubassembly) - Sub-assembly duplication
 
 ## Complete List
 
-- **Property** [Density](Assembly.md#density) in [Assembly](Assembly.md)
-- **Property** [Density](Part.md#density) in [Part](Part.md)
-- **Property** [Description](Assembly.md#description) in [Assembly](Assembly.md)
-- **Property** [Description](Part.md#description) in [Part](Part.md)
-- **Property** [Diameter](Edge.md#diameter) in [Edge](Edge.md)
-- **Method** [DisableInput](Windows.md#disableinput) in [Windows](Windows.md)
-- **Method** [DisplayUnits](Assembly.md#displayunits) in [Assembly](Assembly.md)
-- **Method** [DisplayUnits](Part.md#displayunits) in [Part](Part.md)
-- **Method** [DistanceTo](Face.md#distanceto) in [Face](Face.md)
-- **Property** [DocumentNumber](Assembly.md#documentnumber) in [Assembly](Assembly.md)
-- **Property** [DocumentNumber](Part.md#documentnumber) in [Part](Part.md)
-- **Method** [DuplicatePart](Assembly.md#duplicatepart) in [Assembly](Assembly.md)
-- **Method** [DuplicateSubAssembly](Assembly.md#duplicatesubassembly) in [Assembly](Assembly.md)
+- **Property** [Density](Assembly#density) in [Assembly](Assembly)
+- **Property** [Density](Part#density) in [Part](Part)
+- **Property** [Description](Assembly#description) in [Assembly](Assembly)
+- **Property** [Description](Part#description) in [Part](Part)
+- **Property** [Diameter](Edge#diameter) in [Edge](Edge)
+- **Method** [DisableInput](Windows#disableinput) in [Windows](Windows)
+- **Method** [DisplayUnits](Assembly#displayunits) in [Assembly](Assembly)
+- **Method** [DisplayUnits](Part#displayunits) in [Part](Part)
+- **Method** [DistanceTo](Face#distanceto) in [Face](Face)
+- **Property** [DocumentNumber](Assembly#documentnumber) in [Assembly](Assembly)
+- **Property** [DocumentNumber](Part#documentnumber) in [Part](Part)
+- **Method** [DuplicatePart](Assembly#duplicatepart) in [Assembly](Assembly)
+- **Method** [DuplicateSubAssembly](Assembly#duplicatesubassembly) in [Assembly](Assembly)

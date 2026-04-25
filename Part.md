@@ -43,18 +43,18 @@ part.Save("Part creation complete")
 ```
 
 ## Related Classes
-- [Assembly](Assembly.md) - Contains parts as components
-- [AssembledPart](AssembledPart.md) - Part within an assembly context
-- [Feature](Feature.md) - Part features and operations
-- [Configuration](Configuration.md) - Part configurations
-- [GlobalParameters](GlobalParameters.md) - Part parameters
+- [Assembly](Assembly) - Contains parts as components
+- [AssembledPart](AssembledPart) - Part within an assembly context
+- [Feature](Feature) - Part features and operations
+- [Configuration](Configuration) - Part configurations
+- [GlobalParameters](GlobalParameters) - Part parameters
 
 ## Quick Navigation
-- [Properties](Part.md#properties) - Part properties and metadata
-- [Methods](Part.md#methods) - Available operations
-- [Sketching Methods](Part.md#sketching-methods) - Drawing and sketching
-- [Feature Methods](Part.md#feature-methods) - Feature operations
-- [File Operations](Part.md#file-operations) - Save, export, import
+- [Properties](Part#properties) - Part properties and metadata
+- [Methods](Part#methods) - Available operations
+- [Sketching Methods](Part#sketching-methods) - Drawing and sketching
+- [Feature Methods](Part#feature-methods) - Feature operations
+- [File Operations](Part#file-operations) - Save, export, import
 
 ## Properties
 

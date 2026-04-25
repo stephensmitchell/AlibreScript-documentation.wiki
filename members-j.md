@@ -1,2 +1,2 @@
-- **Method** [Join](Polyline.md#join) in [Polyline](Polyline.md)
-- **Method** [Join](Polyline3D.md#join) in [Polyline3D](Polyline3D.md)
+- **Method** [Join](Polyline#join) in [Polyline](Polyline)
+- **Method** [Join](Polyline3D#join) in [Polyline3D](Polyline3D)

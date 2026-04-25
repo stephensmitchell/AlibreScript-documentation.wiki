@@ -1,1 +1,1 @@
-- **Method** [QuestionDialog](Windows.md#questiondialog) in [Windows](Windows.md)
+- **Method** [QuestionDialog](Windows#questiondialog) in [Windows](Windows)

@@ -29,15 +29,15 @@ circumference = circle.Length
 ```
 
 ## Related Classes
-- [Sketch](Sketch.md) - Contains circle geometry
-- [CircularArc](CircularArc.md) - Arc-based circular geometry
-- [Ellipse](Ellipse.md) - Elliptical geometry
-- [Point](Point.md) - Center point handling
-- [Line](Line.md) - Linear geometry
+- [Sketch](Sketch) - Contains circle geometry
+- [CircularArc](CircularArc) - Arc-based circular geometry
+- [Ellipse](Ellipse) - Elliptical geometry
+- [Point](Point) - Center point handling
+- [Line](Line) - Linear geometry
 
 ## Quick Navigation
-- [Properties](Circle.md#properties) - Circle properties and dimensions
-- [Methods](Circle.md#methods) - Available operations
+- [Properties](Circle#properties) - Circle properties and dimensions
+- [Methods](Circle#methods) - Available operations
 
 ## Properties
 
